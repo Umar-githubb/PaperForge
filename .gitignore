@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+jobs/
+data/
+server/sandbox/node_modules/
+server/test-output/
+client/dist/
+*.log
